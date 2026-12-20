@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://claudiocajado.com.br/sitemap.xml
